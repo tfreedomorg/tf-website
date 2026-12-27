@@ -1,6 +1,6 @@
 {% assign latest_post = site.posts[0] %}
 <!DOCTYPE html>
-<meta http-equiv="refresh" content="1; url={{ latest_post.url }}">
+<meta http-equiv="refresh" content="1; url={{ site.baseurl }}{{ latest_post.url }}">
 <script>
-	window.location.href = "{{ latest_post.url }}"
+	window.location.href = "{{ site.baseurl }}{{ latest_post.url }}"
 </script>

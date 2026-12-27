@@ -1,10 +1,10 @@
 <div class="footer">
 	<div class="btn-group">
 		{% assign active = page.url | downcase | split: '/' %}
-		<a {% if active[1] == 'tos' %}class='btn active'{% else %}class='btn'{% endif %} href="/tos">Terms</a>
-		<a {% if active[1] == 'privacy' %}class='btn active'{% else %}class='btn'{% endif %} href="/privacy">Privacy</a>
+		<a {% if active[1] == 'tos' %}class='btn active'{% else %}class='btn'{% endif %} href="{{ site.baseurl }}/tos">Terms</a>
+		<a {% if active[1] == 'privacy' %}class='btn active'{% else %}class='btn'{% endif %} href="{{ site.baseurl }}/privacy">Privacy</a>
 		<a class="btn" href="mailto:contact@tfreedom.org">Contact</a>
-		<a {% if active[1] == 'sitemap' %}class='btn active'{% else %}class='btn'{% endif %}  class="btn btn-info" href="/sitemap">Sitemap</a>
+		<a {% if active[1] == 'sitemap' %}class='btn active'{% else %}class='btn'{% endif %}  class="btn btn-info" href="{{ site.baseurl }}/sitemap">Sitemap</a>
 	</div>
 	<p>Copyright © {% include num_year.html %} TotalFreedom, some rights reserved.</p>
 	<p>Minecraft is property of <a href="https://www.mojang.com/about/" target="_blank">Mojang Specifications <i class="icon-external-link"></i></a>.</p>

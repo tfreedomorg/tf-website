@@ -22,7 +22,7 @@ Players may join the server with any version of Minecraft: Java Edition from Cla
 Players may also join the server with the latest version of Minecraft using the Bedrock Edition client (port 19132).  Please note that Bedrock support is still considered experimental.  Finally, players may also join the server from within their browsers using the ClassiCube and Eaglercraft clients (using the WebSocket address **wss://play.tfreedom.org**).
 
 ### About admins
-Admins (short for administrators) are trusted members of the TotalFreedom community given special permissions to help moderate the server according to the [Conduct Policy](/info/rules).
+Admins (short for administrators) are trusted members of the TotalFreedom community given special permissions to help moderate the server according to the [Conduct Policy]({{ site.baseurl }}/info/rules).
 
 There are primarily two types of admin ranks, Super Admins and Senior Admins.  Super Admins have the ability to op themselves (or everyone), mute, kick, freeze, smite and ban.  Senior Admins can stop, start, backup, clean and restore the server.  They have access to all Super Admin commands and have the ability to use console commands as well.  You should listen to admins when they ask you to.
 
@@ -36,7 +36,7 @@ To save your builds (i.e. create a WorldEdit schematic), first use the `//wand` 
 To load a schematic back into the world, do `//schem load nameofbuild`, and then `//paste`.
 
 #### WorldEdit cautions
-When using the WorldEdit plugin, avoid selecting a radius greater than 50 or an area greater than 25,000 blocks.  Selecting overly large numbers will typically lag and crash the server (which of course is a violation of the [Conduct Policy](/info/rules)).  If you make a WorldEdit that accidentally causes destruction to the spawn or other player builds, you should immediately say `//undo`.  While accidents can happen, be responsible, and if you're just learning WorldEdit, test the commands in a remote part of the map far away from any other builds.
+When using the WorldEdit plugin, avoid selecting a radius greater than 50 or an area greater than 25,000 blocks.  Selecting overly large numbers will typically lag and crash the server (which of course is a violation of the [Conduct Policy]({{ site.baseurl }}/info/rules)).  If you make a WorldEdit that accidentally causes destruction to the spawn or other player builds, you should immediately say `//undo`.  While accidents can happen, be responsible, and if you're just learning WorldEdit, test the commands in a remote part of the map far away from any other builds.
 
 #### Getting OP'd
 When you join the server, in order to use the full set of commands you must be "opped".  Simply request an admin give you OP permissions.  Without OP, you default to creative mode and may obtain any inventory item.

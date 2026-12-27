@@ -8,7 +8,7 @@ Before you apply to be an admin, you must review this checklist to ensure that y
 If you are a former TotalFreedom admin, stop and fill out the <a href="https://forum.tfreedom.org/t/35" target="_blank">application for reinstatement <i class="icon-external-link"></i></a> instead.
 
 ### Requirements
-1. You must memorize the [Conduct Policy](/info/rules).
+1. You must memorize the [Conduct Policy]({{ site.baseurl }}/info/rules).
 2. You must be aged 13 or older.  This is also required to have a forum and/or Discord account.  If evidence is presented in which you are younger than 13, you will be removed from the forum and Discord server.
 3. You should seriously consider joining an <a href="https://forum.tfreedom.org/c/80" target="_blank">admin crew <i class="icon-external-link"></i></a>.  It's not required, but heavily recommended.  Not only does it look good on an application, but it can give you a better insight on how we operate.
 4. You must handle being an admin without it negatively affecting your school grades, your employment, your family, your mental or physical health, etc.

@@ -5,7 +5,7 @@ permalink: /map/
 ---
 <div class="content">
 	<ul class="breadcrumb">
-    	<li><a href="/">Index</a> <span class="divider">/</span></li>
+    	<li><a href="{{ site.baseurl }}/">Index</a> <span class="divider">/</span></li>
         <li class="active">Dynmap® map</li>
     </ul>
 	<section id="map">

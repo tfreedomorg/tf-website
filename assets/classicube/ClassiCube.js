@@ -4884,7 +4884,7 @@ function copyTempDouble(ptr) {
       xhr.send();
     }function _interop_AsyncDownloadTexturePack(rawPath) {
       var path = UTF8ToString(rawPath);
-      var url  = '/assets/classicube/default.zip';
+      var url  = locateFile('default.zip');
       Module.setStatus('Downloading textures.. (1/2)');
       
       _fetchTexturePackAsync(url, 

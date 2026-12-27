@@ -1,5 +1,6 @@
+{% unless page.redirect contains '://' %}{% assign base = site.baseurl %}{% endunless %}
 <!DOCTYPE html>
-<meta http-equiv="refresh" content="1; url={{ page.redirect }}">
+<meta http-equiv="refresh" content="1; url={{ base }}{{ page.redirect }}">
 <script>
-	window.location.href = "{{ page.redirect }}"
+	window.location.href = "{{ base }}{{ page.redirect }}"
 </script>

@@ -15,23 +15,28 @@ permalink: /play/
 			<div class="controls">
 				<input type="text" id="username" pattern="[A-Za-z0-9_]{3,16}" maxlength="16" title="3 to 16 letters, numbers or underscores" autocomplete="nickname" autocapitalize="off" spellcheck="false">
 				<p class="help-block">You will join the server in offline mode. If your name matches a premium user, it will be changed.</p>
+				<label class="checkbox"><input type="checkbox" id="agree" autocomplete="off"> I am at least 13 years of age and will comply with the <a href="{{ site.baseurl }}/info/rules">Conduct Policy</a>.</label>
 			</div>
 		</div>
 		<div class="form-actions">
-			<button type="submit" class="btn btn-danger">Join the server »</button>
+			<button type="submit" class="btn btn-danger" autocomplete="off" disabled>Join the server »</button>
 		</div>
 	</form>
 	<div class="screen"><canvas id="canvas" tabindex="-1" oncontextmenu="event.preventDefault()"></canvas></div>
 	<p class="status" role="status"></p>
-	<p>By joining, you agree that you are at least 13 years of age and will comply with the <a href="{{ site.baseurl }}/info/rules">Conduct Policy</a>.</p>
-	<br>
 	<div class="controls-guide">
 		<div class="key-groups">
 			<ul class="unstyled">
+				<li><kbd>T</kbd> <span>Chat</span></li>
+				<li><kbd>TAB</kbd> <span>Player list</span></li>
+				<li><kbd>F</kbd> <span>View distance</span></li>
+				<li><kbd>ESC</kbd> <span>Menu</span></li>
+			</ul>
+			<ul class="unstyled">
 				<li class="nav-header">Moving</li>
 				<li><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <span>Move</span></li>
-				<li><kbd>Space</kbd> <span>Jump</span></li>
-				<li><kbd>Shift</kbd> <span>Go faster (hold)</span></li>
+				<li><kbd>SPACE</kbd> <span>Jump</span></li>
+				<li><kbd>SHIFT</kbd> <span>Go faster (hold)</span></li>
 				<li><kbd>R</kbd> <span>Respawn</span></li>
 			</ul>
 			<ul class="unstyled">
@@ -46,15 +51,9 @@ permalink: /play/
 				<li><kbd>B</kbd> <span>Choose a block</span></li>
 				<li><kbd>1</kbd> – <kbd>9</kbd> <span>Switch blocks</span></li>
 			</ul>
-			<ul class="unstyled">
-				<li><kbd>T</kbd> <span>Chat</span></li>
-				<li><kbd>Tab</kbd> <span>Player list</span></li>
-				<li><kbd>F</kbd> <span>View distance</span></li>
-				<li><kbd>Esc</kbd> <span>Menu</span></li>
-			</ul>
 		</div>
-		<br>
 	</div>
+	<br>
 	<h3>How does this work?</h3>
 	<p><a href="https://github.com/ClassiCube/ClassiCube" target="_blank">ClassiCube <i class="icon-external-link"></i></a> is a custom Minecraft Classic compatible client written in C from scratch. Since the TotalFreedom server is compatible with the Classic protocol, ClassiCube can be used to play on the server in your browser over websockets. <a href="{{ site.baseurl }}/info/#how-authentication-works">Learn more »</a></p>
 </div>
@@ -79,20 +78,26 @@ function randomName() {
 let defaultName = randomName();
 try { defaultName = localStorage.getItem('username') || defaultName; } catch (e) {} // storage can be blocked
 username.value = username.placeholder = defaultName;
+document.getElementById('agree').addEventListener('change', function () {
+	client.querySelector('form button').disabled = !this.checked;
+});
 client.querySelector('form').addEventListener('submit', function (event) {
 	event.preventDefault();
 	if (!username.value || !username.checkValidity()) username.value = defaultName;
 	try { localStorage.setItem('username', username.value); } catch (e) {}
 	username.blur();
 	client.classList.add('playing');
-	setStatus('Loading the client...');
+	setStatus('');
 	Module = {
 		arguments: [username.value, '', BRIDGE.address, BRIDGE.port],
 		canvas: canvas,
 		preRun: [resizeGameCanvas],
 		print: console.log,
 		printErr: console.error,
-		setStatus: setStatus
+		setStatus: function () {},
+		postMainLoop: function () {
+			if (!Browser.mainLoop.func) setTimeout(function () { location.reload(); }, 300);
+		}
 	};
 	const script = document.createElement('script');
 	script.src = '{{ site.baseurl }}/assets/classicube/ClassiCube.js';

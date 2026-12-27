@@ -371,6 +371,10 @@ section > .page-header {
 	color: #999;
 	text-shadow: 0 1px 0 #fff;
 }
+.form-horizontal .checkbox {
+	max-width: 300px;
+	margin-top: 18px;
+}
 .form-horizontal .form-actions {
 	margin: 0;
 	padding-left: calc(35% + 20px);
@@ -408,7 +412,7 @@ section > .page-header {
 .key-groups ul {
 	margin: 0;
 }
-.key-groups ul:last-child {
+.key-groups ul:first-child {
 	align-self: end;
 }
 .key-groups .nav-header {

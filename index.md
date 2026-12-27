@@ -17,10 +17,10 @@ permalink: /
 				<input type="text" id="server-address" value="play.tfreedom.org" readonly><button type="button" class="btn copy" onclick="copyAddress()"><i class="icon-paste"></i> <span>Copy</span></button>
 			</div>
 		</div>
+		<a class="btn btn-large btn-danger joinBrowser" href="/play/"><img src="/assets/svg/cube_icon.svg" alt=""> Play in your browser »</a>
+		<p class="disclaimer ink">Uses <a href="https://github.com/ClassiCube/ClassiCube" target="_blank">ClassiCube <i class="icon-external-link"></i></a>. By joining, you are subject to the <a href="/info/rules">Conduct Policy</a>.</p>
 		<a class="btn btn-large btn-success joinDiscord" href="/discord/" target="_blank"><img src="/assets/svg/discord_icon.svg" alt=""> Join our Discord server <i class="icon-external-link" style="margin-left:5px"></i></a>
 		<p class="disclaimer ink">By joining, you are subject to the <a href="https://discord.com/terms" target="_blank">terms and conditions <i class="icon-external-link"></i></a> of Discord, Inc.</p>
-		<a class="btn btn-large btn-danger joinBrowser" href="/play/"><img src="/assets/svg/cube_icon.svg" alt=""> Play in your browser</a>
-		<p class="disclaimer ink">You must be 13 years or older to play on the server.</p>
 		<div class="social-links">
 			<a class="btn" href="https://github.com/tfreedomorg" target="_blank"><i class="icon-github-alt"></i> GitHub <i class="icon-external-link"></i></a>
 			<div class="btn-group">

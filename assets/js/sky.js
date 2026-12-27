@@ -3,6 +3,7 @@
 	const SPEED = 1.5; // 1 is the game's own speed (a day in 20 minutes)
 	const EMPTY_SPEED = 10; // while there is no sun, moon or changing light to watch
 	const TICKS_PER_SECOND = 20, DAY = 24000;
+	const FPS = 30;
 
 	const sky = document.querySelector('.jumbotron.index');
 	const calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -153,11 +154,14 @@
 		el.style.transform = 'translate3d(' + view.cx.toFixed(2) + 'px,' + y.toFixed(2) + 'px,0) scale(' + (width / 100).toFixed(4) + ')';
 		return { y, r: width / 2 };
 	}
+	let starry = false;
 	function drawStars(cos, sin) {
 		const s = clamp(0.75 - cos * 2), shine = s * s * 0.9, cp = Math.cos(CAM.pitch), sp = Math.sin(CAM.pitch);
+		if (shine < 0.01 && !starry) return;
 		g.setTransform(1, 0, 0, 1, 0, 0);
 		g.clearRect(0, 0, canvas.width, canvas.height);
-		if (shine < 0.01) return;
+		starry = shine >= 0.01;
+		if (!starry) return;
 		g.fillStyle = '#fff';
 		for (const star of stars) {
 			const y = star.y * cos + star.z * sin, z = star.z * cos - star.y * sin, yc = y * cp - z * sp, zc = z * cp + y * sp;
@@ -191,6 +195,10 @@
 	function step(now) {
 		frame = 0;
 		if (calm.matches || !seen) return;
+		if (last && now - last < 1000 / FPS - 4) {
+			frame = requestAnimationFrame(step);
+			return;
+		}
 		const seconds = last ? Math.min(now - last, 100) / 1000 : 0;
 		rate += ((empty ? EMPTY_SPEED : SPEED) - rate) * Math.min(1, seconds * 2); // eases between the two speeds
 		time = (time + seconds * TICKS_PER_SECOND * rate) % DAY;

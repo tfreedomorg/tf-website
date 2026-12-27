@@ -108,7 +108,7 @@ body > .container-fluid {
 	margin-top: 4px;
 }
 .jumbotron.index {
-	--scenery: 345px;
+	--scenery: 340px;
 	position: relative;
 	background: linear-gradient(#90b7ff 0, #90b7ff calc(100% - var(--scenery)), #c6c2d2 calc(100% - var(--scenery) * 0.64));
 	border-radius: 0 0 5px 5px;
@@ -308,13 +308,17 @@ body > .container-fluid {
 	cursor: text;
 }
 .server-ip .btn.active {
-	border-color: rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.1) #b3b3b3;
+	border-color: rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.25);
 }
 @supports (field-sizing: content) {
 	.server-ip input[readonly] {
 		width: auto;
 		field-sizing: content;
 	}
+}
+.server-ip label:not(.ink) + .input-append input[readonly] {
+	background: #ccc;
+	border-color: #999;
 }
 .btn.joinBrowser, .btn.joinDiscord {
 	font-size: 21px;

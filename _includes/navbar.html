@@ -22,8 +22,8 @@
 					<li {% if active[1] == 'stats' or active[1] == 'play' %}class='dropdown active'{% else %}class='dropdown'{% endif %}>
 						<a href="#" class="dropdown-toggle" data-toggle="dropdown">Resources <b class="caret"></b></a>
 						<ul class="dropdown-menu">
-							<li {% if active[1] == 'stats' %}class='active'{% endif %}><a href="{{ site.baseurl }}/stats">Server statistics</a></li>
 							<li {% if active[1] == 'play' %}class='active'{% endif %}><a href="{{ site.baseurl }}/play">Browser client</a></li>
+							<li {% if active[1] == 'stats' %}class='active'{% endif %}><a href="{{ site.baseurl }}/stats">Stats for nerds</a></li>
 							<li class="divider"></li>
 							<li class="nav-header">External pages</li>
 							<li><a href="{{ site.baseurl }}/discord/" target="_blank">Discord server <i class="icon-external-link"></i></a></li>

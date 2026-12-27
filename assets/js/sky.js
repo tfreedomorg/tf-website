@@ -1,7 +1,7 @@
 (function () {
 	const START = 132; // time of day the page opens on, in ticks: just after sunrise, with the sun sitting under the buttons
 	const SPEED = 1.5; // 1 is the game's own speed (a day in 20 minutes)
-	const EMPTY_SPEED = 10; // while there is no sun, moon or changing light to watch
+	const EMPTY_SPEED = 6; // by day, while the sun is out of view
 	const TICKS_PER_SECOND = 20, DAY = 24000;
 	const FPS = 30;
 
@@ -15,6 +15,7 @@
 	const sun = sky.querySelector('.sun'), moon = sky.querySelector('.moon'), canvas = sky.querySelector('.stars'), g = canvas.getContext('2d');
 	const cloudCanvas = sky.querySelector('.clouds'), cg = cloudCanvas.getContext('2d');
 	const words = Array.from(sky.querySelectorAll('h1, .lead, .server-status.text, .server-ip label, .disclaimer'));
+	const address = sky.querySelector('.server-ip label'), buttons = sky.querySelectorAll('.refreshStatus, .copy, .social-links .btn');
 	const mix = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t), clamp = (v) => Math.min(1, Math.max(0, v));
 
 	const stars = [];
@@ -98,6 +99,7 @@
 			const white = 1.05 / (Math.max(...behind) + 0.05), black = (Math.min(...behind) + 0.05) / 0.05, isBlack = el.classList.contains('ink');
 			if (isBlack ? white > black * 1.02 : black > white * 1.02) el.classList.toggle('ink');
 		});
+		buttons.forEach((el) => el.classList.toggle('btn-inverse', !address.classList.contains('ink')));
 	}
 	function paintClouds(l) {
 		const behind = mix(SKY, DARK, l.night), tint = mix([255, 255, 255], [84, 92, 120], l.night), bright = luminance(behind);
@@ -184,10 +186,9 @@
 			paintClouds(l);
 		}
 		const s = place(sun, cos, -sin, 0.152), m = place(moon, -cos, sin, 0.105);
-		const inView = (body) => body && body.y + body.r * 3 > 0; // with some room for its glow
-		empty = !inView(s) && !inView(m) && (l.night === 0 || l.night === 1);
 		if (m) moon.style.opacity = (0.3 + 0.7 * clamp((clear(view.cx, m.y) - m.r) / 24)).toFixed(3);
 		drawStars(cos, sin);
+		empty = !starry && !(s && s.y + s.r * 3 > 0); // with some room for its glow
 		drawClouds();
 	}
 

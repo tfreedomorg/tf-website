@@ -328,24 +328,6 @@ body > .container-fluid {
 .social-links .dropdown-menu {
 	text-align: left;
 }
-.hero-unit.map {
-	margin: 0;
-	padding: 0;
-	height: 675px;
-	height: calc(100vh - 380px);
-	min-height: 400px;
-	border: 1px solid #a6a6a6;
-	border-radius: 6px 6px 0 0;
-	box-shadow: 0 1px 3px rgb(0 0 0 / 20%);
-}
-.hero-unit.map iframe {
-	border-radius: 5px 5px 0 0;
-}
-iframe {
-	width: 100%;
-	height: 100%;
-	border: 0;
-}
 .footer {
 	clear: left;
 	margin: 25px 0 50px 0;
@@ -357,22 +339,6 @@ iframe {
 /* Section pages */
 section > .page-header {
 	margin-bottom: 1rem;
-}
-section .alert {
-	margin: 0 0 10px;
-}
-/* Gallery */
-#gallery .thumbnails {
-	display: flex;
-	justify-content: center;
-}
-/* Apply to build */
-.typeform-widget {
-	margin-top: 15px;
-	background: #f5f5f5;
-	border: 1px solid #e3e3e3;
-	border-radius: 5px;
-	box-shadow: 0 1px 4px rgb(0 0 0 / 7%);
 }
 #sitemap li {
 	line-height: 26px;
@@ -429,7 +395,57 @@ section .alert {
 .browser-client .status:empty {
 	display: none;
 }
+.key-groups {
+	display: grid;
+	grid-template-columns: repeat(4, auto);
+	justify-content: space-between;
+	gap: 10px 20px;
+	padding: 12px 20px 15px;
+	background: #f5f5f5;
+	border: 1px solid #e3e3e3;
+	border-radius: 5px;
+}
+.key-groups ul {
+	margin: 0;
+}
+.key-groups ul:last-child {
+	align-self: end;
+}
+.key-groups .nav-header {
+	padding: 0;
+}
+.key-groups li:not(.nav-header) {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	margin-top: 6px;
+}
+.key-groups li span {
+	margin-left: 4px;
+	color: #595959;
+}
+kbd {
+	box-sizing: border-box;
+	min-width: 24px;
+	padding: 1px 6px;
+	font: bold 12px/20px "Helvetica Neue", Helvetica, Arial, sans-serif;
+	text-align: center;
+	color: #333;
+	text-shadow: 0 1px 0 #fff;
+	background: linear-gradient(#fff, #e6e6e6);
+	border: 1px solid #bbb;
+	border-bottom-width: 3px;
+	border-radius: 4px;
+}
+@media (max-width: 767px) {
+	.key-groups {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
 @media (pointer: coarse) {
+	.controls-guide {
+		display: none;
+	}
 	.browser-client.playing .screen {
 		position: fixed;
 		z-index: 3;
@@ -452,9 +468,6 @@ section .alert {
 .support-sidebar .span9 {
 	width: unset;
 	max-width: 700px;
-}
-.support-sidebar .span3 .tabbable.tabs-left {
-	margin-top: 20px;
 }
 .support-sidebar code {
 	background-color: #fee9cc;
@@ -569,9 +582,6 @@ section > .page-header {
 	}
 	.form-horizontal .form-actions {
 		padding-left: 20px;
-	}
-	#gallery .thumbnails {
-		flex-wrap: wrap;
 	}
 	.support-sidebar {
 		flex-direction: column;

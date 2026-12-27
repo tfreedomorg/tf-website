@@ -18,7 +18,7 @@ permalink: /
 			</div>
 		</div>
 		<a class="btn btn-large btn-danger joinBrowser" href="{{ site.baseurl }}/play/"><img src="{{ site.baseurl }}/assets/svg/cube_icon.svg" alt=""> Play in your browser »</a>
-		<p class="disclaimer ink">Uses <a href="https://github.com/ClassiCube/ClassiCube" target="_blank">ClassiCube <i class="icon-external-link"></i></a>. By joining, you are subject to the <a href="{{ site.baseurl }}/info/rules">Conduct Policy</a>.</p>
+		<p class="disclaimer ink">Uses <a href="https://github.com/ClassiCube/ClassiCube" target="_blank">ClassiCube <i class="icon-external-link"></i></a>. By joining, you agree to the <a href="{{ site.baseurl }}/info/rules">Conduct Policy</a>.</p>
 		<a class="btn btn-large btn-success joinDiscord" href="{{ site.baseurl }}/discord/" target="_blank"><img src="{{ site.baseurl }}/assets/svg/discord_icon.svg" alt=""> Join our Discord server <i class="icon-external-link" style="margin-left:5px"></i></a>
 		<p class="disclaimer ink">By joining, you are subject to the <a href="https://discord.com/terms" target="_blank">terms and conditions <i class="icon-external-link"></i></a> of Discord, Inc.</p>
 		<div class="social-links">

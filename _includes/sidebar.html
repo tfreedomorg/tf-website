@@ -1,8 +1,10 @@
 {% assign active = page.url | downcase | split: '/' %}
-<li class="nav-header">Introduction</li>
 <li {% if active[2] == null %}class='active'{% endif %}><a href="{{ site.baseurl }}/info">About the server</a></li>
 <li {% if active[2] == 'rules' %}class='active'{% endif %}><a href="{{ site.baseurl }}/info/rules">Conduct Policy</a></li>
 <li {% if active[2] == 'issues' %}class='active'{% endif %}><a href="{{ site.baseurl }}/info/issues">Report an issue</a></li>
 <li {% if active[2] == 'appeal' %}class='active'{% endif %}><a href="{{ site.baseurl }}/info/appeal">Appeal a ban</a></li>
 <li {% if active[2] == 'admin' %}class='active'{% endif %}><a href="{{ site.baseurl }}/info/admin">Become an admin</a></li>
-<li class="nav-header">To be continued</li>
+<li class="nav-header">Developers</li>
+<li {% if active[2] == 'dev' and active[3] == 'tfco' %}class='active'{% endif %}><a href="{{ site.baseurl }}/info/dev/tfco">About the organization</a></li>
+<li {% if active[2] == 'dev' and active[3] == 'totalfreedommod' %}class='active'{% endif %}><a href="{{ site.baseurl }}/info/dev/totalfreedommod">TotalFreedomMod</a></li>
+<li {% if active[2] == 'dev' and active[3] == 'sundries' %}class='active'{% endif %}><a href="{{ site.baseurl }}/info/dev/sundries">Sundries</a></li>

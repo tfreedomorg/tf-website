@@ -9,17 +9,17 @@ That being said, "total freedom" does not, by any means, translate to "total ana
 
 The IP address of the server is **play.tfreedom.org**.  The server's features are fully upgraded to the Minecraft server version **{{ site.mc_version }}**.  In addition, the server does not require for players to own a Minecraft account.
 
+### Supported clients
+Players may join the server with any version of Minecraft: Java Edition from Classic 0.30 up to {{ site.mc_version }} using the vanilla Java client (port 25565).  However, client versions below 1.7.2 will not be able to authenticate with Mojang, and will be placed in offline mode.
+
+Players may also join the server with the latest version of Minecraft using the Bedrock Edition client (port 19132).  Please note that Bedrock support is still considered experimental.  Finally, players may also join the server from within their browsers using the ClassiCube and Eaglercraft clients (using the websocket address **wss://play.tfreedom.org**).
+
 ### How authentication works
 The primary server address (play.tfreedom.org) is served as "premium", meaning that players who are playing in online mode will go through the Mojang authentication process.  However, TotalFreedom is also a "cracked" server, which means that you may play on the server while in offline mode (no authentication).
 
 Offline mode players may not impersonate the usernames of players who own their account, because premium usernames are still authenticated upon login.  It is possible to log in using a premium username, however you will be automatically renamed so as to avoid impersonating that user.  This allows for "partial online mode" status, where some players are protected by authentication without preventing offline mode players from joining.
 
 Offline mode players are encouraged to "register" their usernames using the command `/register <password>`, which allows for you to select a password that you will use in order to "login" to that account after joining the server, using the command `/login <password>`.  This helps protect an account that would otherwise have no form of authentication because the username does not belong to a premium account.
-
-### Supported clients
-Players may join the server with any version of Minecraft: Java Edition from Classic 0.30 up to {{ site.mc_version }} using the vanilla Java client (port 25565).  However, client versions below 1.7.2 will not be able to authenticate with Mojang, and will be placed in offline mode.
-
-Players may also join the server with the latest version of Minecraft using the Bedrock Edition client (port 19132).  Please note that Bedrock support is still considered experimental.  Finally, players may also join the server from within their browsers using the ClassiCube and Eaglercraft clients (using the WebSocket address **wss://play.tfreedom.org**).
 
 ### About admins
 Admins (short for administrators) are trusted members of the TotalFreedom community given special permissions to help moderate the server according to the [Conduct Policy]({{ site.baseurl }}/info/rules).

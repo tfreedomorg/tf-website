@@ -3,13 +3,6 @@ layout: special
 title: Contact us
 permalink: /contact/
 ---
-All requests can be directed to **[contact@tfreedom.org](mailto:contact@tfreedom.org)**.  You may also find what you need under [Report an issue]({{ site.baseurl }}/info/issues), [Appeal a ban]({{ site.baseurl }}/info/appeal) or [Become an admin]({{ site.baseurl }}/info/admin).
+There are multiple ways to contact a member of the TotalFreedom staff.  If you are having a problem with the server or wish to report misconduct, you may find what you need under [Report an issue]({{ site.baseurl }}/info/issues).  If you were banned from the server either by mistake or wish to appeal your conduct, you may [Appeal a ban]({{ site.baseurl }}/info/appeal).  Finally, if you are looking to become a part of our admin team, you may read more at [Become an admin]({{ site.baseurl }}/info/admin).
 
-### Who runs the server
-
-TotalFreedom is managed by a team of administrators.  The current members of each group are listed on the community forum.
-
-- <a href="https://forum.tfreedom.org/g/exec_admins" target="_blank">Executive Admins <i class="icon-external-link"></i></a> lead the server and its community.  They decide on admin applications and handle the most serious matters.
-- <a href="https://forum.tfreedom.org/g/senior_admins" target="_blank">Senior Admins <i class="icon-external-link"></i></a> can start, stop, back up, clean and restore the server.
-- <a href="https://forum.tfreedom.org/g/super_admins" target="_blank">Super Admins <i class="icon-external-link"></i></a> moderate the server according to the [Conduct Policy]({{ site.baseurl }}/info/rules).
-- <a href="https://forum.tfreedom.org/g/developers" target="_blank">Developers <i class="icon-external-link"></i></a> work on the software that the server runs on.
+All requests, notices, and formal communications can be directed to **[contact@tfreedom.org](mailto:contact@tfreedom.org)**.  For DMCA requests and other legal matters pertaining to this Service, you may direct them to **[dmca@tfreedom.org](mailto:dmca@tfreedom.org)**.

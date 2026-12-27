@@ -2,10 +2,12 @@
 layout: default
 ---
 
+{% assign active = page.url | downcase | split: '/' %}
 <div class="content">
 	<ul class="breadcrumb">
 		<li><a href="{{ site.baseurl }}/">Index</a> <span class="divider">/</span></li>
 		<li class="active">Information <span class="divider">/</span></li>
+		{% if active[2] == 'dev' %}<li class="active">Developers <span class="divider">/</span></li>{% endif %}
 		<li class="active">{{ page.title }}</li>
 	</ul>
 	<div class="support-sidebar">

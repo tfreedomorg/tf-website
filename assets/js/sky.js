@@ -1,5 +1,5 @@
 (function () {
-	const START = 132; // time of day the page opens on, in ticks: just after sunrise, with the sun sitting under the buttons
+	const START = 23922; // time of day the page opens on, in ticks
 	const SPEED = 1.5; // 1 is the game's own speed (a day in 20 minutes)
 	const EMPTY_SPEED = 6; // by day, while the sun is out of view
 	const TICKS_PER_SECOND = 20, DAY = 24000;

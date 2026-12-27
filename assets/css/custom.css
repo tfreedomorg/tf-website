@@ -110,7 +110,7 @@ body > .container-fluid {
 .jumbotron.index {
 	--scenery: 340px;
 	position: relative;
-	background: linear-gradient(#90b7ff 0, #90b7ff calc(100% - var(--scenery)), #c6c2d2 calc(100% - var(--scenery) * 0.64));
+	background: linear-gradient(#80a3e4 0, #80a3e4 calc(100% - var(--scenery)), #b7a8b1 calc(100% - var(--scenery) * 0.64));
 	border-radius: 0 0 5px 5px;
 	box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
 	text-align: center;
@@ -144,7 +144,7 @@ body > .container-fluid {
 }
 .jumbotron.index .ink {
 	color: #000;
-	text-shadow: 0 1px 1px rgba(255, 255, 255, 0.5);
+	text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 .heavens {
 	position: absolute;
@@ -197,51 +197,6 @@ body > .container-fluid {
 	opacity: 0;
 	will-change: opacity;
 }
-.jumbotron.blog {
-	position: relative;
-	color: #fff;
-	text-shadow: 0 1px 2px rgba(0, 0, 0, .5);
-	text-align: center;
-	/*background: -webkit-linear-gradient(#004D9F, #049cd9);*/
-	background-color: #222;
-	background-image: linear-gradient(30deg, #333 12%, transparent 12.5%, transparent 87%, #333 87.5%, #333),linear-gradient(150deg, #333 12%, transparent 12.5%, transparent 87%, #333 87.5%, #333),linear-gradient(30deg, #333 12%, transparent 12.5%, transparent 87%, #333 87.5%, #333),linear-gradient(150deg, #333 12%, transparent 12.5%, transparent 87%, #333 87.5%, #333),linear-gradient(60deg, #444 25%, transparent 25.5%, transparent 75%, #444 75%, #444),linear-gradient(60deg, #444 25%, transparent 25.5%, transparent 75%, #444 75%, #444);
-	background-size: 80px 140px;
-	background-position: 0 0, 0 0, 40px 70px, 40px 70px, 0 0, 40px 70px;
-	background-position-x: center, center, calc(50% - 40px), calc(50% - 40px), center, calc(50% - 40px);
-	background-position-y: 0, 0, 70px, 70px, 0, 70px;
-	background-attachment: fixed;
-	border-bottom-left-radius: 5px;
-    border-bottom-right-radius: 5px;
-	box-shadow: inset 0 10px 30px rgba(0, 0, 0, 0.75);
-	border: 1px solid rgba(0, 0, 0, 0.75);
-	border-top: 0;
-}
-.jumbotron.blog .inner {
-	padding: 25px 10px;
-}
-.jumbotron.blog h1 {
-	font-family: Georgia, serif;
-	font-weight: normal;
-	letter-spacing: -0.5px;
-}
-.jumbotron.blog p {
-	font-size: 125%;
-	max-width: 750px;
-	margin: 0 auto 8px auto;
-	line-height: 1.5;
-}
-.jumbotron.blog ul.links {
-	margin-bottom: 0;
-}
-.jumbotron.blog ul.links li a {
-	color: #fff;
-	text-decoration-line: underline;
-	text-decoration-style: dotted;
-	text-underline-offset: 3px;
-}
-.jumbotron.blog ul.links li a:hover, .jumbotron.blog ul.links li a:active {
-	text-decoration-style: solid;
-}
 .lead {
 	font-weight: normal;
 }
@@ -276,7 +231,7 @@ body > .container-fluid {
 	margin: 0;
 }
 .server-status.text, .server-ip label {
-	text-shadow: 0 1px 1px rgba(0, 0, 0, 0.45);
+	text-shadow: 0 1px 0 rgba(0, 0, 0, 0.45);
 }
 .server-status > .btn.refreshStatus {
 	padding: 0 6px;
@@ -347,6 +302,9 @@ body > .container-fluid {
 .btn.joinDiscord:active,
 .btn.joinDiscord.active {
   background-color: #343ea4 \9;
+}
+.btn-large > i:first-child {
+	margin-right: 0.14em;
 }
 .btn.joinBrowser > img, .btn.joinDiscord > img {
 	height: 25px;
@@ -444,7 +402,8 @@ section .alert {
 }
 .form-horizontal .help-block {
 	max-width: 320px;
-	font-size: 13px;
+	color: #999;
+	text-shadow: 0 1px 0 #fff;
 }
 .form-horizontal .form-actions {
 	margin: 0;
@@ -483,38 +442,19 @@ section .alert {
 	}
 }
 /* Support pages */
-.support-sidebar, .blog-sidebar {
+.support-sidebar {
 	display: flex;
 }
-.support-sidebar .span3, .blog-sidebar .span3 {
+.support-sidebar .span3 {
 	min-width: 220px;
 	margin-left: 0;
 }
-.blog-sidebar .span3 {
-	min-height: 500px;
-	margin-top: -5px;
-	background: #f5f5f5;
-	border: 1px solid #e3e3e3;
-	border-top: 0;
-	border-bottom-left-radius: 5px;
-	border-bottom-right-radius: 5px;
-}
-.support-sidebar .span9, .blog-sidebar .span9 {
+.support-sidebar .span9 {
 	width: unset;
 	max-width: 700px;
 }
 .support-sidebar .span3 .tabbable.tabs-left {
 	margin-top: 20px;
-}
-.blog-sidebar .span3 .tabbable.tabs-left {
-	margin-top: 25px;
-	padding-left: 5px;
-}
-.blog-sidebar .span3 .tabbable.tabs-left .nav.nav-tabs {
-	margin-right: -1px;
-}
-.blog-sidebar .span3 .tabs-left>.nav-tabs .active>a {
-	box-shadow: 0 1px 1px rgba(0,0,0,0.05);
 }
 .support-sidebar code {
 	background-color: #fee9cc;
@@ -533,11 +473,10 @@ section > .page-header {
 	margin-bottom: 7px;
 	padding-bottom: 0;
 }
-.support .page-header h1, .blog-post .page-header h1 {
+.support .page-header h1 {
 	margin-bottom: 7px;
 }
-.support h1, .support h2, .support h3, .support h4, .support h5, .support h6,
-.blog-post h1, .blog-post h2, .blog-post h3, .blog-post h4, .blog-post h5, .blog-post h6 {
+.support h1, .support h2, .support h3, .support h4, .support h5, .support h6 {
 	line-height: 1;
 	margin-top: 17px;
 	margin-bottom: 10px;

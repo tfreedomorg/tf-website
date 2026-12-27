@@ -72,7 +72,7 @@ permalink: /stats/
 <script>
 function getServerStatus() {
 	const statusText = document.querySelector('.server-status.text');
-	MinecraftAPI.getServerStatus('play.aedi.app', function (error, server) {  
+	MinecraftAPI.getServerStatus('play.tfreedom.org', function (error, server) {  
 		// Populate values:
 		// Server status
 		document.getElementById('srv-data-status').innerHTML = '\"' + server.status + '\"';

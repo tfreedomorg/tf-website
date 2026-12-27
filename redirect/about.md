@@ -1,5 +1,5 @@
 ---
 layout: redirect
 permalink: /about/
-redirect: /support/#aboutServer
+redirect: /info/#aboutServer
 ---

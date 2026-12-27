@@ -1,5 +1,5 @@
 ---
 layout: redirect
 permalink: /rules/
-redirect: /support/rules/
+redirect: /info/rules/
 ---

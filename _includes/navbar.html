@@ -1,40 +1,39 @@
 {% assign active = page.url | downcase | split: '/' %}
-<div {% if active[1] == 'blog' %}class='navbar squared'{% else %}class='navbar'{% endif %}>
+<div {% if active[1] == null or active[1] == 'blog' %}class='navbar squared'{% else %}class='navbar'{% endif %}>
 	<div class="navbar-inner">
 		<div class="container">
-			<ul class="nav">
-				<li {% if active[1] == null %}class='active'{% endif %}><a href="/">Index</a></li>
-				<li {% if active[1] == 'blog' %}class='active'{% endif %}><a href="/blog/latest">Blog</a></li>
-				<li {% if active[1] == 'resources' or active[1] == 'map' or active[1] == 'stats' %}class='dropdown active'{% else %}class='dropdown'{% endif %}>
-					<a href="#" class="dropdown-toggle" data-toggle="dropdown">Resources <b class="caret"></b></a>
-					<ul class="dropdown-menu">
-						<li {% if active[1] == 'map' %}class='active'{% endif %}><a href="/map">Dynmap® map</a></li>
-						<li {% if active[1] == 'stats' %}class='active'{% endif %}><a href="/stats">Server statistics</a></li>
-						<li class="divider"></li>
-						<li class="nav-header">Forms</li>
-						<li><a href="/forms/banned">Appeal a ban</a></li>
-						<li><a href="/forms/architect">Become an architect</a></li>
-						<li class="divider"></li>
-						<li class="nav-header">External pages</li>
-						<li><a href="https://files.aedi.app/" target="_blank">Static file server <i class="icon-external-link"></i></a></li>
-						<li><a href="https://panel.aedi.app/" target="_blank">Pterodactyl® panel <i class="icon-external-link"></i></a></li>
-						<li><a href="https://www.planetminecraft.com/member/aedifi" target="_blank">Planet Minecraft <i class="icon-external-link"></i></a></li>
-					</ul>
-				</li>
-				<li {% if active[1] == 'support' %}class='dropdown active'{% else %}class='dropdown'{% endif %}>
-					<a href="#" class="dropdown-toggle" data-toggle="dropdown">Support <b class="caret"></b></a>
-					<ul class="dropdown-menu">
-						<li class="nav-header">Introduction</li>
-						<li {% if active[1] == 'support' and active[2] == null %}class='active'{% endif %}><a href="/support">About the server</a></li>
-						<li {% if active[1] == 'support' and active[2] == 'rules' %}class='active'{% endif %}><a href="/support/rules">Conduct policy</a></li>
-						<li {% if active[1] == 'support' and active[2] == 'issues' %}class='active'{% endif %}><a href="/support/issues">Reporting issues</a></li>
-						<li {% if active[1] == 'support' and active[2] == 'faq' %}class='active'{% endif %}><a href="/support/faq">Frequently asked questions</a></li>
-						<li class="divider"></li>
-						<li><a href="/support">More articles »</a></li>
-					</ul>
-				</li>
-				<li><a href="https://forum.aedi.app">Forum</a></li>
-			</ul>
+			<button type="button" class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse" aria-label="Menu"><span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span></button>
+			<a {% if active[1] == null %}class='brand active' aria-current="page"{% else %}class='brand'{% endif %} href="/"><img src="/assets/svg/logo-light.svg" alt="TotalFreedom"></a>
+			<div class="nav-collapse collapse">
+				<ul class="nav">
+					<li {% if active[1] == 'info' %}class='dropdown active'{% else %}class='dropdown'{% endif %}>
+						<a href="#" class="dropdown-toggle" data-toggle="dropdown">Information <b class="caret"></b></a>
+						<ul class="dropdown-menu">
+							<li class="nav-header">Introduction</li>
+							<li {% if active[1] == 'info' and active[2] == null %}class='active'{% endif %}><a href="/info">About the server</a></li>
+							<li {% if active[1] == 'info' and active[2] == 'rules' %}class='active'{% endif %}><a href="/info/rules">Conduct Policy</a></li>
+							<li {% if active[1] == 'info' and active[2] == 'issues' %}class='active'{% endif %}><a href="/info/issues">Report an issue</a></li>
+							<li {% if active[1] == 'info' and active[2] == 'appeal' %}class='active'{% endif %}><a href="/info/appeal">Appeal a ban</a></li>
+							<li {% if active[1] == 'info' and active[2] == 'admin' %}class='active'{% endif %}><a href="/info/admin">Become an admin</a></li>
+							<li class="divider"></li>
+							<li><a href="/info">More articles »</a></li>
+						</ul>
+					</li>
+					<li {% if active[1] == 'stats' or active[1] == 'play' %}class='dropdown active'{% else %}class='dropdown'{% endif %}>
+						<a href="#" class="dropdown-toggle" data-toggle="dropdown">Resources <b class="caret"></b></a>
+						<ul class="dropdown-menu">
+							<li {% if active[1] == 'stats' %}class='active'{% endif %}><a href="/stats">Server statistics</a></li>
+							<li {% if active[1] == 'play' %}class='active'{% endif %}><a href="/play">Browser client</a></li>
+							<li class="divider"></li>
+							<li class="nav-header">External pages</li>
+							<li><a href="/discord/" target="_blank">Discord server <i class="icon-external-link"></i></a></li>
+							<li><a href="https://github.com/tfreedomorg" target="_blank">GitHub page <i class="icon-external-link"></i></a></li>
+							<li><a href="/pmc/" target="_blank">Planet Minecraft <i class="icon-external-link"></i></a></li>
+						</ul>
+					</li>
+					<li><a href="/forums/" target="_blank">Community forum <i class="icon-external-link"></i></a></li>
+				</ul>
+			</div>
 		</div>
 	</div>
 </div>

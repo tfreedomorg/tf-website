@@ -5,7 +5,8 @@ permalink: /play/
 ---
 <div class="content browser-client">
 	<ul class="breadcrumb">
-		<li><a href="/">Index</a> <span class="divider">/</span></li>
+		<li><a href="{{ site.baseurl }}/">Index</a> <span class="divider">/</span></li>
+		<li class="active">Resources <span class="divider">/</span></li>
 		<li class="active">Browser client</li>
 	</ul>
 	<form class="form-horizontal" novalidate>
@@ -22,10 +23,10 @@ permalink: /play/
 	</form>
 	<div class="screen"><canvas id="canvas" tabindex="-1" oncontextmenu="event.preventDefault()"></canvas></div>
 	<p class="status" role="status"></p>
-	<p>By joining, you agree that you are at least 13 years of age and will comply with the <a href="/info/rules">Conduct Policy</a>.</p>
+	<p>By joining, you agree that you are at least 13 years of age and will comply with the <a href="{{ site.baseurl }}/info/rules">Conduct Policy</a>.</p>
 	<br>
 	<h3>How does this work?</h3>
-	<p><a href="https://github.com/ClassiCube/ClassiCube" target="_blank">ClassiCube <i class="icon-external-link"></i></a> is a custom Minecraft Classic compatible client written in C from scratch. Since the TotalFreedom server is compatible with the Classic protocol, ClassiCube can be used to play on the server in your browser over websockets. <a href="/info/#how-authentication-works">Learn more »</a></p>
+	<p><a href="https://github.com/ClassiCube/ClassiCube" target="_blank">ClassiCube <i class="icon-external-link"></i></a> is a custom Minecraft Classic compatible client written in C from scratch. Since the TotalFreedom server is compatible with the Classic protocol, ClassiCube can be used to play on the server in your browser over websockets. <a href="{{ site.baseurl }}/info/#how-authentication-works">Learn more »</a></p>
 </div>
 <script>
 const BRIDGE = { address: 'play.tfreedom.org', port: '443' };
@@ -64,7 +65,7 @@ client.querySelector('form').addEventListener('submit', function (event) {
 		setStatus: setStatus
 	};
 	const script = document.createElement('script');
-	script.src = '/assets/classicube/ClassiCube.js';
+	script.src = '{{ site.baseurl }}/assets/classicube/ClassiCube.js';
 	script.onerror = function () { client.classList.remove('playing'); setStatus('The client could not be loaded. Please try again.'); };
 	document.body.appendChild(script);
 });

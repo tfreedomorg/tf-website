@@ -7,7 +7,7 @@ permalink: /
 	<div class="heavens" aria-hidden="true"><canvas class="stars"></canvas><div class="sun"></div><div class="moon"></div><canvas class="clouds"></canvas></div>
 	<div class="inner">
 		<h1 class="ink">The original <span>all-op</span> Minecraft server.</h1>
-		<p class="lead ink">Every player gets creative mode and operator commands. Build with WorldEdit, fight your friends, or just goof around.</p>
+		<p class="lead ink">Every player gets creative mode and operator commands. Build with WorldEdit, PvP/melee others, or just chill. <a href="{{ site.baseurl }}/info">Learn more »</a></p>
 		<div class="server-status frame">
 			<div class="server-status indicator"></div><p class="server-status text ink">Obtaining server status...</p> <button type="button" class="btn btn-mini refreshStatus" aria-label="Refresh server status" onclick="getServerStatus()"><i class="icon-refresh"></i></button>
 		</div>

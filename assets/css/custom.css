@@ -356,7 +356,7 @@ body > .container-fluid {
 	line-height: 1.25;
 	text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
 }
-.disclaimer a, .disclaimer a:hover, .disclaimer a:focus {
+.jumbotron.index .lead a, .disclaimer a, .disclaimer a:hover, .disclaimer a:focus {
 	color: inherit;
 	text-decoration: underline;
 }
@@ -412,6 +412,9 @@ section .alert {
 	border-radius: 5px;
 	box-shadow: 0 1px 4px rgb(0 0 0 / 7%);
 }
+#sitemap li {
+	line-height: 26px;
+}
 .browser-client form, .browser-client .screen {
 	box-sizing: border-box;
 	aspect-ratio: 16 / 9;
@@ -443,7 +446,7 @@ section .alert {
 	margin: 0;
 	padding-left: calc(35% + 20px);
 	border-radius: 0 0 4px 4px;
-	background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.25)), url(/assets/classicube/stone.png) 0 0 / 64px;
+	background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.25)), url(../classicube/stone.png) 0 0 / 64px;
 	image-rendering: pixelated;
 }
 .browser-client .screen {
@@ -561,14 +564,14 @@ section > .page-header {
 		border-top: 1px solid rgba(0, 0, 0, 0.35);
 	}
 	.navbar .nav > li > a {
-		padding: 12px 16px;
+		padding: 8px 16px;
 		font-size: 15px;
 	}
 	.navbar .nav > li > .dropdown-menu {
 		position: static;
 		float: none;
 		margin: 0;
-		padding: 0 0 8px;
+		padding: 5px 0;
 		border: 0;
 		border-radius: 0;
 		background: rgba(0, 0, 0, 0.5);
@@ -579,11 +582,11 @@ section > .page-header {
 		display: none;
 	}
 	.navbar .dropdown-menu > li > a {
-		padding: 12px 32px;
+		padding: 5px 32px;
 		color: #eee;
 	}
 	.navbar .dropdown-menu > .nav-header {
-		padding: 12px 32px 4px;
+		padding: 5px 32px;
 		text-shadow: none;
 	}
 	/* Homepage */

@@ -6,6 +6,7 @@ permalink: /stats/
 <div class="content">
 	<ul class="breadcrumb">
     	<li><a href="{{ site.baseurl }}/">Index</a> <span class="divider">/</span></li>
+    	<li class="active">Resources <span class="divider">/</span></li>
         <li class="active">Server statistics</li>
     </ul>
 	<table class="table table-bordered table-striped server-stats" style="margin-bottom:10px">
